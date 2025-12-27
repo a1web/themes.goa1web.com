@@ -1,0 +1,47 @@
+@import url(http://themes.goa1web.com/global/global.css);
+
+/* IE png fix */
+#footer .sitecredit { background:url(http://themes.goa1web.com/global/icons/a1-gray.png); _behavior: url(http://themes.goa1web.com/global/iepngfix.htc); }
+
+body { background:#000; color:#fff;  }
+#wrapper_container { clear:both; }
+#wrapper { width:937px; margin: 0 auto; position:relative; clear:both; }
+
+#header_container  { display:block; clear:both; background:url(header-background.png) bottom left no-repeat; height:80px; }
+#header  { display:block; clear:both; float:none; /* height:36px; */ line-height:36px;  }
+#header p.logo  { font-size:28px; color:#c6c6c6; float:left; width:50%; /* height:36px; overflow:hidden; height:36px; */ position:relative; top:33px; left: 22px; }
+#header p.logo  a { color:#c6c6c6; }
+/*#header p.logo:before { content: "\BB \ "; }*/
+#header p span  { color:#ccc; }
+#header p.tagline { font-size:16px; float:right; /*position:relative; bottom:30px; right:0;*/ width:50%; /* height:36px; overflow:hidden; */ text-align:right; }
+
+#footer_container  { display:block; clear:both; padding: 0 20px; }
+#footer { color:#aaa; font-size:11px; clear:both; }
+#footer a { color:#aaa; }
+/* #footer ul { float:left; } */
+
+#top-nav { clear:both; height:20px; }
+#top-nav ul { position:absolute; right:24px; /*top:50px;*/ }
+#top-nav ul li a { color:#f52625; }
+
+
+#content_container { background:#010101 url(footer-background.gif) bottom left no-repeat; position:relative; padding:0 0 33px; }
+#content { border-left:#575757 8px solid; border-right:#575757 8px solid; width:891px; position:relative; padding: 15px; }
+
+#content div.inner { background:#1a1a1a; /*padding:6px; */ }
+/* #101010 */
+#content div.highlight { background:#ff8b00 url(highlight.gif) top left repeat-x; height:133px; width:300px; border:#000 1px solid; }
+
+#contactpage form { width:500px; height:400px; }
+.contactinfo {  float:left; width:250px; }
+
+#homepage div.inner { margin:0 0 0 266px; border:6px #1a1a1a solid; background:#1e1e1e; position:relative; }
+#homepage #banner { margin:0 0 13px; }
+div.side-nav { background:#101010; width:198px; position:absolute; left:-272px; top:-6px; border:6px #1a1a1a solid; padding:30px; /*display:block; float:left;*/ }
+
+div.notepad,
+div.notes { background:#fd8700 top left no-repeat; width:300px; height:133px; float:left; -moz-border-radius: 8px; -webkit-border-radius: 8px; }
+div.notepad { background-image: url(red-notepad.gif); }
+div.notes { background-image: url(red-notes.gif); }
+
+#homepage #content div.notes { float:right; }

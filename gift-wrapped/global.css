@@ -1,0 +1,49 @@
+/* gift-wrapped @2009 A1 Web Consulting */
+* { margin:0; padding:0; }
+body { margin:5px 0; background:#006b81; font: normal normal 11px/1.25em Verdana,sans-serif; }
+img {border:0;}
+
+a:link { text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+#tempimage {border:5px #fff solid;}
+#wrapper{ width:770px; margin:0 auto; }
+#content_container {width:770px;height:602px; background:url(content-background.png); border:5px #fff solid; z-index:1;  }
+#content { position:relative; left:186px; top:106px; width:517px; height:358px; }
+#header { height:5px; overflow:hidden; }
+#footer { font-size: 10px; color:#96ceef; }
+#breadbox {  }
+
+/*
+
+
+*/
+#top-nav {height:0px; overflow:hidden;  position:relative; left:258px; top:0px; background:#f00; z-index:100;  }
+#top-nav ul { list-style-type:none;  }
+#top-nav ul li a { position:absolute; width:151px; height:99px; line-height:99px; overflow:hidden; display:block; }
+#top-nav ul li.alpha a { left:0; top:486px; background:#f00; }
+#top-nav ul li.beta a { left:108px; top:486px; background:#0f0; }
+#top-nav ul li.gamma a { left:216px; top:486px; background:#00f; }
+#top-nav ul li.omega a { left:324px; top:486px; background:#f0f; }
+
+/*------Form------*/
+#contactpage #content { position:relative; left:331px; top:130px; width:350px; height:300px; }
+form { position:absolute; right:0; bottom:0; }
+form span.required { color:#f00; }
+form label { text-align:left; }
+form label span { color:#f00; }
+form fieldset { background:#fbf2a3; padding:4px; border:#00b2d6 1px solid; }
+form fieldset p { margin:0 0 4px 0; }
+fieldset legend { background:#00b2d6; color:#fff; margin:0 0 0 .5em; padding:.5em; font-weight:bold; font-size:1.1em; }
+label.error { color:#f00; }
+button{ padding:.25em 1em; }
+textarea {width:100%;}
+form div.errorsummary label { display:block; color: #f00; }
+
+#searchpage0 #content form fieldset p label { min-width:auto; display:inline; float:none; }
+#contactform  fieldset p label { min-width:100px; display:block; float:left; }
+
+.clear { clear:both; }
+.fleft { float:left; }
+.fright { float:right; }
+.red { color: #f00; }

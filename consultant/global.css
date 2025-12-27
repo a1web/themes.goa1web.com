@@ -1,0 +1,49 @@
+@import url(http://themes.goa1web.com/global/global.css);
+
+/* IE png fix */
+#footer .sitecredit { _behavior: url(http://themes.goa1web.com/global/iepngfix.htc); }
+
+#wrapper_container { clear:both; }
+#wrapper { width:770px; margin: 24px auto 0; position:relative; clear:both; }
+
+#header_container  { display:block; clear:both; }
+#header  { display:block; clear:both; float:none; /* height:36px; height:36px; */ line-height:36px;  }
+#header p.logo  { font-size:28px; color:/*#578fc1;*/#296597; float:left; width:50%; /* height:36px; overflow:hidden; height:36px; */ }
+#header p.logo:before { content: "\BB \ "; }
+#header p span  { color:#ccc; }
+#header p.tagline { font-size:16px; float:right; /*position:relative; bottom:30px; right:0;*/ width:50%; /* height:36px; overflow:hidden; */ text-align:right; }
+
+#footer { color:#aaa; font-size:11px; clear:both; position:relative; }
+#footer a { color:#aaa; }
+/* #footer ul { float:left; } */
+
+#top-nav { clear:both; height:20px; }
+#top-nav ul { position:absolute; right:0; /*top:50px;*/ }
+
+#content h1 { margin: 0 auto 1em; padding-top: 150px; border: 1px solid #666; width: 770px;  height:0; background:#999 url(last-will.jpg);	
+background:#999; overflow:hidden; -moz-border-radius-topleft: 36px; -webkit-border-top-left-radius: 36px; -moz-border-radius-bottomright: 36px; -webkit-border-bottom-right-radius: 36px;
+-webkit-box-shadow: #aaa 3px 3px 7px;	
+-moz-box-shadow: #aaa 3px 3px 7px; 
+filter: progid:DXImageTransform.Microsoft.Shadow(color=#aaaaaa,direction=135,strength=4);
+}
+
+#content { width:770px; position:relative; }
+#content ul li li { margin-left:1em; }
+#content ul li li:before { content: "\BB \ "; }
+
+#homepage #content h1 { 	padding-top: 300px;	/* width: 750px;	padding: 260px 0 0 20px; height: 40px; */ }
+
+#homepage #content p {  }
+#homepage #content p { font-size:11px; }
+
+/* #servicespage #content h1 { margin: 0 auto;	border: 1px solid #666;	width: 770px;	padding-top: 150px; height:0;	/* width: 750px;	padding: 260px 0 0 20px; height: 40px; overflow:hidden; -moz-border-radius-topleft: 36px; -webkit-border-top-left-radius: 36px; -moz-border-radius-bottomright: 36px; -webkit-border-bottom-right-radius: 36px; } */
+
+/*
+#contactpage form { width: 400px; float:right; }
+#contactpage form fieldset { width: 100%; }
+#contactpage formo { width: 400px; float:left; }*/
+#contactpage form,
+#map { width:500px; height:400px; }
+.contactinfo {  float:left; width:250px; }
+
+#map_container { border:solid 1px #000; position:relative; margin: 0 0 0 268px; padding:0; width: 500px; height: 400px; overflow:hidden; }

@@ -1,0 +1,30 @@
+@import url(http://themes.goa1web.com/global/global.css);
+
+/* IE png fix */
+#footer .sitecredit { _behavior: url(http://themes.goa1web.com/global/iepngfix.htc); }
+
+#wrapper_container { clear:both; }
+#wrapper { width:960px; margin: 0 auto 0; position:relative; clear:both; }
+
+#header_container  { display:block; clear:both; }
+
+#footer { color:#aaa; font-size:11px; clear:both; position:relative; }
+
+#top-nav { clear:both; /* height:20px;*/ }
+#top-nav a { display:block; width:20px; height:0; line-height:20px; padding:20px 0 0; float:right; /*margin:5px;*/ overflow:hidden; }
+#top-nav a.black { background:#000; }
+#top-nav a.gray { background:#777; }
+#top-nav a.white { background:#fff; }
+
+#content img { border: 1px solid #666;
+	background:#999; overflow:hidden; 
+	-webkit-box-shadow: #333 3px 3px 7px;	
+	-moz-box-shadow: #333 3px 3px 7px; 
+	filter: progid:DXImageTransform.Microsoft.Shadow(color=#aaaaaa,direction=135,strength=4);
+}
+
+#content { width:960px; position:relative; }
+#content ul li li { margin-left:1em; }
+#content ul li li:before { content: "\BB \ "; }
+
+h1 { font-size:14px; line-height:16px; }
